@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinela - Cadastro de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hospital.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <a href="index.html"
+           style="text-decoration:none; color:rgb(103,191,229); font-size:14px; display:inline-block; margin-bottom:12px;">
+            ⬅ Voltar para login
+        </a>
+
+        <button
+            type="button"
+            class="btn-almoxarifado"
+            onclick="window.location.href='almoxarifado.html'">
+            📦 Acessar almoxarifado
+        </button>
+
+        <h2>👥 Cadastrar usuário</h2>
+
+        <form id="formUsuario">
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Nome do usuário (Login)"
+                required
+            >
+
+            <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+                required
+            >
+
+            <select id="tipo" required>
+                <option value="">Selecione o setor</option>
+                <option value="atendimento">Atendimento</option>
+                <option value="triagem">Triagem</option>
+                <option value="medico">Médico</option>
+                <option value="almoxarifado">Almoxarifado</option>
+            </select>
+
+            <button type="submit">Cadastrar usuário</button>
+
+        </form>
+
+        <hr style="margin:25px 0; border:none; border-top:1px solid #ccc;">
+
+        <h3>🧾 Usuários cadastrados</h3>
+
+        <div id="listaUsuarios">
+            Carregando usuários...
+        </div>
+
+    </div>
+
+    <script>
+        const API = "/api/usuarios";
+
+        const formulario = document.getElementById("formUsuario");
+        const lista = document.getElementById("listaUsuarios");
+
+        // CADASTRAR USUÁRIO
+        formulario.addEventListener("submit", async function(e) {
+            e.preventDefault();
+
+            const usuario = document.getElementById("usuario").value.trim();
+            const senha = document.getElementById("senha").value;
+            const perfil = document.getElementById("tipo").value;
+
+            try {
+                const resposta = await fetch(API, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        usuario,
+                        senha,
+                        perfil
+                    })
+                });
+
+                const dados = await resposta.json();
+
+                if (!resposta.ok) {
+                    throw new Error(dados.mensagem || "Erro ao cadastrar usuário.");
+                }
+
+                alert("Usuário cadastrado com sucesso!");
+
+                formulario.reset();
+
+                carregarUsuarios();
+
+            } catch (erro) {
+                alert("Erro: " + erro.message);
+            }
+        });
+
+        // LISTAR USUÁRIOS
+        async function carregarUsuarios() {
+            try {
+                const resposta = await fetch(API);
+
+                if (!resposta.ok) {
+                    throw new Error("Não foi possível carregar os usuários.");
+                }
+
+                const usuarios = await resposta.json();
+
+                lista.innerHTML = "";
+
+                if (usuarios.length === 0) {
+                    lista.textContent = "Nenhum usuário cadastrado.";
+                    return;
+                }
+
+                usuarios.forEach(u => {
+                    const card = document.createElement("div");
+                    card.className = "card";
+
+                    const nome = document.createElement("b");
+                    nome.textContent = "Usuário: " + u.usuario;
+
+                    const setor = document.createElement("p");
+                    setor.textContent = "Setor: " + u.perfil;
+
+                    card.appendChild(nome);
+                    card.appendChild(setor);
+
+                    lista.appendChild(card);
+                });
+
+            } catch (erro) {
+                lista.textContent = erro.message;
+                console.error(erro);
+            }
+        }
+
+        // CARREGAR AUTOMATICAMENTE
+        carregarUsuarios();
+    </script>
+
+</body>
+</html>

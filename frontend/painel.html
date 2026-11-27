@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sentinela - Painel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #fff0f5, #ffe0eb);
+            color: #71334e;
+            min-height: 100vh;
+        }
+
+        /* CABEÇALHO */
+        .topo {
+            background: linear-gradient(135deg, #e75480, #c93670);
+            color: white;
+            padding: 25px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(180, 40, 100, 0.2);
+        }
+
+        .topo h1 {
+            font-size: 30px;
+            margin-bottom: 6px;
+        }
+
+        .topo p {
+            color: #ffe5ee;
+            font-size: 14px;
+        }
+
+        .botao-claro {
+            background: white;
+            color: #c93670;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 24px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .botao-claro:hover {
+            background: #ffe0eb;
+            transform: scale(1.04);
+        }
+
+        /* CONTEÚDO */
+        .conteudo {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+
+        .conteudo h2 {
+            color: #c93670;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .descricao {
+            color: #986078;
+            margin-bottom: 28px;
+        }
+
+        /* CARTÕES */
+        .cartoes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+            margin-bottom: 45px;
+        }
+
+        .cartao {
+            background: white;
+            border: 1px solid #f5c2d5;
+            border-radius: 18px;
+            padding: 25px;
+            text-decoration: none;
+            color: #71334e;
+            box-shadow: 0 5px 18px rgba(201, 54, 112, 0.10);
+            transition: 0.3s;
+        }
+
+        .cartao:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px rgba(201, 54, 112, 0.20);
+            border-color: #e75480;
+        }
+
+        .cartao span {
+            display: inline-block;
+            background: #ffe0eb;
+            color: #c93670;
+            padding: 9px 14px;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .cartao h3 {
+            color: #c93670;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .cartao p {
+            color: #986078;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* RESUMO */
+        .resumo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .numero {
+            background: white;
+            border-left: 5px solid #e75480;
+            border-radius: 14px;
+            padding: 23px;
+            box-shadow: 0 5px 18px rgba(201, 54, 112, 0.10);
+        }
+
+        .numero p {
+            color: #986078;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .numero strong {
+            color: #c93670;
+            font-size: 32px;
+        }
+
+        /* RODAPÉ */
+        .rodape {
+            text-align: center;
+            padding: 25px;
+            color: #b36b89;
+            font-size: 13px;
+        }
+
+        /* CELULAR */
+        @media (max-width: 600px) {
+            .topo {
+                padding: 20px;
+                gap: 15px;
+            }
+
+            .topo h1 {
+                font-size: 24px;
+            }
+
+            .conteudo {
+                width: 92%;
+                margin: 25px auto;
+            }
+
+            .cartoes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="hospital.css">
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <div>
+            <h1>Sentinela</h1>
+            <p>Sistema de atendimento hospitalar</p>
+        </div>
+
+        <button class="botao-claro" onclick="sair()">
+            Sair
+        </button>
+
+    </header>
+
+    <main class="conteudo">
+
+        <h2>Bem-vindo ao painel principal!</h2>
+
+        <p class="descricao">
+            Escolha a área que deseja acessar.
+        </p>
+
+        <section class="cartoes">
+
+            <a class="cartao" href="atendimento.html">
+                <span>01</span>
+                <h3>Atendimento</h3>
+                <p>Cadastrar pacientes e registrar atendimentos.</p>
+            </a>
+
+            <a class="cartao" href="triagem.html">
+                <span>02</span>
+                <h3>Triagem</h3>
+                <p>Definir prioridades e adicionar observações.</p>
+            </a>
+
+            <a class="cartao" href="medico.html">
+                <span>03</span>
+                <h3>Consulta médica</h3>
+                <p>Visualizar e concluir atendimentos.</p>
+            </a>
+
+            <a class="cartao" href="tv.html">
+                <span>04</span>
+                <h3>Painel da TV</h3>
+                <p>Acompanhar a fila de atendimento.</p>
+            </a>
+
+            <a class="cartao" href="almoxerifado.html">
+                <span>05</span>
+                <h3>Almoxarifado</h3>
+                <p>Consultar e controlar medicamentos.</p>
+            </a>
+
+            <a class="cartao" href="admin.html">
+                <span>06</span>
+                <h3>Usuários</h3>
+                <p>Cadastrar e gerenciar usuários.</p>
+            </a>
+
+        </section>
+
+        <h2>Resumo do atendimento</h2>
+
+        <section class="resumo">
+
+            <div class="numero">
+                <p>Total de registros</p>
+                <strong id="total">0</strong>
+            </div>
+
+            <div class="numero">
+                <p>Aguardando triagem</p>
+                <strong id="triagem">0</strong>
+            </div>
+
+            <div class="numero">
+                <p>Aguardando médico</p>
+                <strong id="medico">0</strong>
+            </div>
+
+            <div class="numero">
+                <p>Concluídos</p>
+                <strong id="concluidos">0</strong>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        Sentinela © 2026 — Sistema de atendimento
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

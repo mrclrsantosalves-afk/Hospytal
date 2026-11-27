@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinela - Atendimento</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hospital.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div>
+            <h1>Atendimento</h1>
+            <p>Cadastro de pacientes</p>
+        </div>
+
+        <nav class="navegacao">
+            <a class="botao-claro" href="painel.html">
+                Voltar ao painel
+            </a>
+
+            <a class="botao-claro" href="almoxerifado.html">
+                📦 Almoxarifado
+            </a>
+
+            <a class="botao-claro" href="index.html">
+                Sair
+            </a>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="painel">
+            <h2>Novo cadastro</h2>
+
+            <form id="form-paciente">
+
+                <label for="nome">Nome do paciente</label>
+                <input
+                    id="nome"
+                    required
+                    maxlength="100"
+                    placeholder="Nome completo"
+                >
+
+                <label for="documento">
+                    Documento ou identificação
+                </label>
+
+                <input
+                    id="documento"
+                    required
+                    maxlength="40"
+                    placeholder="Identificação"
+                >
+
+                <label for="tipo-atendimento">
+                    Tipo de atendimento
+                </label>
+
+                <select id="tipo-atendimento" required>
+                    <option value="">Selecione</option>
+                    <option>Clínico geral</option>
+                    <option>Enfermagem</option>
+                    <option>Retorno</option>
+                    <option>Outro</option>
+                </select>
+
+                <button type="submit">
+                    Cadastrar paciente
+                </button>
+
+                <p id="mensagem-cadastro" class="mensagem"></p>
+
+            </form>
+        </section>
+
+        <section class="painel">
+            <h2>Pacientes cadastrados</h2>
+
+            <div class="tabela-larga">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Atendimento</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-atendimento"></tbody>
+
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

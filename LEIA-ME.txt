@@ -1,0 +1,26 @@
+SENTINELA - COMO EXECUTAR
+
+1. Extraia a pasta Sentinela_aluno.zip.
+2. Abra a pasta Sentinela_aluno inteira no VS Code.
+3. Abra o terminal do VS Code (Terminal > Novo Terminal).
+4. Digite:
+
+   cd backend
+   npm install
+   npm start
+
+5. Quando aparecer "Sentinela funcionando em http://localhost:3000", abra no navegador:
+   http://localhost:3000
+
+IMPORTANTE:
+- Não abra o index.html pelo Live Server. O sistema precisa do servidor Node.
+- Deixe o terminal aberto enquanto estiver usando o sistema.
+- Usuários de demonstração:
+  atendimento / 123
+  triagem / 123
+  medico / 123
+- Todos os cadastros ficam guardados no arquivo backend/db.json.
+- Para testar o fluxo: cadastre em Atendimento, classifique em Triagem,
+  conclua em Consulta médica e veja a fila no Painel da TV.
+- É um protótipo para demonstração escolar. Não use dados reais de pacientes.
+- O login é demonstrativo e não é segurança adequada para uso real.

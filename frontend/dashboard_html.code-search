@@ -1,0 +1,24 @@
+# Query: dashboard.html
+# ContextLines: 1
+
+4 results - 4 files
+
+frontend\atendimento.html:
+  19          <nav class="navegacao">
+  20:             <a class="botao-claro" href="painel.html">
+  21                  Voltar ao painel
+
+frontend\medico.html:
+  19          <nav class="navegacao">
+  20:             <a class="botao-claro" href="painel.html">
+  21                  Voltar ao painel
+
+frontend\script.js:
+  86              const paginas = {
+  87:                 admin: "painel.html",
+  88                  atendimento: "/atendimento.html",
+
+frontend\tv.html:
+   9  <body class="pagina-tv">
+  10:     <header class="topo"><div><h1>Sentinela</h1><p>Painel de chamada</p></div><a class="botao-claro" href="painel.html">Voltar ao painel</a></header>
+  11      <main class="conteudo">

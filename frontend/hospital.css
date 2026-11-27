@@ -1,0 +1,393 @@
+:root {
+    --hospital-navy: #8f4568;
+    --hospital-blue: #d98ab1;
+    --hospital-teal: #c9789d;
+    --hospital-mint: #fdeaf3;
+    --hospital-sky: #fff5f9;
+    --hospital-ink: #60384d;
+    --hospital-muted: #946d82;
+    --hospital-line: #efcfde;
+    --hospital-white: #ffffff;
+    --hospital-danger: #c94a55;
+    --hospital-warning: #d9902f;
+    --hospital-shadow: 0 14px 36px rgba(169, 93, 130, 0.11);
+}
+
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #deb4c8 transparent;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(215, 132, 175, 0.10), transparent 24rem),
+        linear-gradient(145deg, #fffafd 0%, #fff1f7 100%);
+    color: var(--hospital-ink);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(169, 93, 130, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(169, 93, 130, 0.025) 1px, transparent 1px);
+    background-size: 28px 28px;
+    z-index: -1;
+}
+
+.topo,
+.navbar {
+    position: relative;
+    background: linear-gradient(115deg, #a95f82 0%, #cf89ac 72%, #dea4be 100%) !important;
+    color: white !important;
+    border-bottom: 4px solid rgba(255, 228, 239, 0.75);
+    box-shadow: 0 8px 28px rgba(169, 93, 130, 0.16);
+}
+
+.topo {
+    min-height: 94px;
+    padding: 20px 5% !important;
+}
+
+.topo h1,
+.navbar h1,
+.nav-brand h1 {
+    color: white !important;
+    letter-spacing: 0.1px;
+}
+
+.topo p,
+.topo .subtitulo,
+.nav-brand span {
+    color: #fff1f7 !important;
+}
+
+.topo::before,
+.navbar::before {
+    content: "";
+    position: absolute;
+    right: 7%;
+    bottom: -18px;
+    width: 38px;
+    height: 38px;
+    border: 8px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+}
+
+.conteudo,
+.container {
+    width: min(1180px, 92%) !important;
+    max-width: 1180px !important;
+    margin: 34px auto !important;
+}
+
+.conteudo h2,
+.container h2,
+.container h3,
+.painel h2,
+.card-header h2 {
+    color: var(--hospital-navy);
+}
+
+.descricao,
+.container p,
+.painel p,
+.subtitulo {
+    color: var(--hospital-muted);
+}
+
+.cartoes,
+.resumo,
+.stats-bar {
+    gap: 20px !important;
+}
+
+.cartao,
+.numero,
+.painel,
+.card,
+.stat-card,
+.login,
+.container {
+    background: rgba(255,255,255,0.96) !important;
+    border: 1px solid var(--hospital-line) !important;
+    box-shadow: var(--hospital-shadow) !important;
+}
+
+.cartao,
+.numero,
+.painel,
+.card,
+.stat-card {
+    border-radius: 16px !important;
+}
+
+.cartao {
+    position: relative;
+    overflow: hidden;
+}
+
+.cartao::after {
+    content: "+";
+    position: absolute;
+    right: -8px;
+    bottom: -24px;
+    color: rgba(201, 120, 157, 0.10);
+    font-size: 112px;
+    font-weight: 300;
+}
+
+.cartao:hover {
+    transform: translateY(-5px) !important;
+    border-color: #d6adc1 !important;
+}
+
+.cartao span,
+.numero {
+    border-left-color: var(--hospital-teal) !important;
+}
+
+.cartao span {
+    background: var(--hospital-mint) !important;
+    color: var(--hospital-teal) !important;
+}
+
+.cartao h3,
+.numero strong {
+    color: var(--hospital-navy) !important;
+}
+
+.painel,
+.card,
+.stat-card {
+    padding: 24px;
+}
+
+.painel {
+    margin-bottom: 22px;
+}
+
+input,
+select {
+    border: 1px solid #e4bdce !important;
+    border-radius: 9px !important;
+    background: #fffafb !important;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+.search-input:focus {
+    outline: none;
+    border-color: #d98ab1 !important;
+    box-shadow: 0 0 0 3px rgba(217, 138, 177, 0.12) !important;
+}
+
+button,
+.botao-claro,
+.btn-nav,
+.btn-sm,
+.btn-full,
+.tab-btn,
+.chip {
+    border-radius: 9px !important;
+    font-weight: 700;
+}
+
+button,
+.botao-claro,
+.btn-nav,
+.btn-sm,
+.btn-full {
+    transition: 0.2s ease;
+}
+
+button,
+.botao-claro {
+    background: var(--hospital-blue) !important;
+    color: white !important;
+    border: 0;
+}
+
+button:hover,
+.botao-claro:hover,
+.btn-nav:hover,
+.btn-sm:hover,
+.btn-full:hover {
+    filter: brightness(0.96);
+    transform: translateY(-1px);
+}
+
+.navegacao,
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.botao-claro,
+.btn-nav,
+.btn-secondary {
+    background: white !important;
+    color: var(--hospital-navy) !important;
+    box-shadow: 0 4px 12px rgba(15, 55, 82, 0.08);
+}
+
+.tabela-larga {
+    border: 1px solid var(--hospital-line);
+    border-radius: 12px;
+    background: white;
+}
+
+table {
+    overflow: hidden;
+    border-collapse: separate !important;
+    border-spacing: 0;
+}
+
+thead th,
+.estoque-table th {
+    background: #fceef5 !important;
+    color: #89566d !important;
+    border-bottom: 1px solid #eccfdd !important;
+}
+
+tbody td,
+.estoque-table td {
+    border-bottom: 1px solid #edf2f5 !important;
+}
+
+tbody tr:hover,
+.estoque-table tbody tr:hover {
+    background: #fff7fb;
+}
+
+.login {
+    max-width: 430px;
+    padding: 38px !important;
+    border-radius: 20px !important;
+}
+
+.login h1 {
+    color: var(--hospital-navy) !important;
+}
+
+.login h1::before {
+    content: "+ ";
+    color: #c9789d;
+}
+
+.mensagem {
+    color: var(--hospital-teal) !important;
+}
+
+.mensagem.erro {
+    color: var(--hospital-danger) !important;
+}
+
+.rodape {
+    color: var(--hospital-muted);
+}
+
+.container {
+    padding: 28px;
+    border-radius: 18px;
+}
+
+.container .card,
+#listaUsuarios .card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 15px 18px;
+    border-radius: 11px;
+}
+
+.btn-almoxarifado {
+    width: auto;
+    float: right;
+    margin-top: 0;
+    background: var(--hospital-teal) !important;
+}
+
+.fila-tv {
+    gap: 18px;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #fff8fb, #fceef5) !important;
+    border: 1px solid #eccfdd !important;
+    border-left: 5px solid var(--hospital-teal) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 8px 22px rgba(39, 91, 118, 0.08);
+}
+
+.chamada h3,
+.chamada strong {
+    color: var(--hospital-navy) !important;
+}
+
+.alerta-estoque {
+    border-left-color: var(--hospital-warning) !important;
+}
+
+.tab-btn.active,
+.chip.active {
+    background: var(--hospital-teal) !important;
+    color: white !important;
+}
+
+.modal-box {
+    border: 1px solid var(--hospital-line);
+    border-radius: 18px;
+    box-shadow: 0 24px 70px rgba(139, 77, 108, 0.20);
+}
+
+.toast {
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(20, 50, 72, 0.18);
+}
+
+@media (max-width: 760px) {
+    .topo,
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+
+    .navegacao,
+    .nav-user {
+        width: 100%;
+    }
+
+    .navegacao .botao-claro,
+    .nav-user .btn-nav,
+    .nav-user .user-pill {
+        flex: 1;
+        text-align: center;
+    }
+
+    .conteudo,
+    .container {
+        width: 94% !important;
+        margin: 20px auto !important;
+    }
+
+    .painel,
+    .card,
+    .container {
+        padding: 18px;
+    }
+
+    .btn-almoxarifado {
+        float: none;
+        width: 100%;
+        margin-bottom: 18px;
+    }
+}

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinela - Consulta</title>
+    <link rel="stylesheet" href="medico.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hospital.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div>
+            <h1>Consulta médica</h1>
+            <p>Fila de atendimento</p>
+        </div>
+
+        <nav class="navegacao">
+            <a class="botao-claro" href="painel.html">
+                Voltar ao painel
+            </a>
+
+            <a class="botao-claro" href="atendimento.html">
+                Atendimento
+            </a>
+
+            <a class="botao-claro" href="almoxerifado.html">
+                📦 Almoxarifado
+            </a>
+
+            <a class="botao-claro" href="index.html">
+                Sair
+            </a>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="painel">
+            <h2>Aguardando atendimento médico</h2>
+
+            <div class="tabela-larga">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Paciente</th>
+                            <th>Atendimento</th>
+                            <th>Prioridade</th>
+                            <th>Observação</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-medico"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="painel">
+            <h2>Atendimentos concluídos</h2>
+
+            <div class="tabela-larga">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Paciente</th>
+                            <th>Atendimento</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-concluidos"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

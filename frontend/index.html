@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinela - Entrar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #edf2ff;
+        }
+
+        .login {
+            background: white;
+            width: 90%;
+            max-width: 440px;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px #00000012;
+            text-align: center;
+        }
+
+        /* LOGO SENTINELA */
+        .logo-sentinela {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .logo-sentinela svg {
+            width: 95px;
+            height: 95px;
+            filter: drop-shadow(0 5px 8px #e879a855);
+        }
+
+        .logo-sentinela span {
+            color: #d9468c;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-top: 8px;
+        }
+
+        h1 {
+            color: #3156a3;
+            margin: 0 0 5px;
+            font-size: 36px;
+        }
+
+        .subtitulo {
+            color: #718096;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin: 15px 0 8px;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d5ddec;
+            border-radius: 9px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 9px;
+            background: #3156a3;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #244481;
+        }
+
+        .mensagem {
+            color: #23804a;
+            margin-top: 12px;
+        }
+
+        .erro {
+            color: #c62828;
+        }
+    </style>
+
+    <link rel="stylesheet" href="hospital.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="login">
+
+        <!-- LOGO ROSA DO SENTINELA -->
+        <div class="logo-sentinela">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Sentinela">
+
+                <defs>
+                    <linearGradient id="rosaEscudo" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#f9a8d4"/>
+                        <stop offset="100%" stop-color="#db2777"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Escudo -->
+                <path
+                    d="M60 7 L104 24 V55 C104 83 85 104 60 115 C35 104 16 83 16 55 V24 Z"
+                    fill="url(#rosaEscudo)"
+                />
+
+                <!-- Contorno interno -->
+                <path
+                    d="M60 17 L94 30 V55 C94 76 80 93 60 103 C40 93 26 76 26 55 V30 Z"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="2.5"
+                    opacity="0.8"
+                />
+
+                <!-- Cruz médica -->
+                <rect x="51" y="34" width="18" height="52" rx="4" fill="white"/>
+                <rect x="34" y="51" width="52" height="18" rx="4" fill="white"/>
+
+                <!-- Brilho -->
+                <circle cx="91" cy="17" r="5" fill="#fbcfe8"/>
+                <circle cx="20" cy="76" r="3" fill="#fbcfe8"/>
+
+            </svg>
+
+            <span>SISTEMA HOSPITALAR</span>
+        </div>
+
+        <h1>Sentinela</h1>
+        <p class="subtitulo">Sistema de atendimento</p>
+
+        <form id="form-login">
+            <label for="usuario">Usuário</label>
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Digite seu usuário"
+                required
+            >
+
+            <label for="senha">Senha</label>
+            <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+                required
+            >
+
+            <button type="submit">Entrar</button>
+
+            <p id="mensagem-login" class="mensagem"></p>
+        </form>
+    </main>
+</body>
+</html>

@@ -1,0 +1,249 @@
+{
+  "pacientes": [
+    {
+      "id": 1,
+      "nome": "maria",
+      "documento": "indentificação",
+      "atendimento": "Clínico geral",
+      "status": "Aguardando médico",
+      "prioridade": "Moderada",
+      "observacao": "dor de cabeça",
+      "criadoEm": "26/11/2026, 12:37:54"
+    },
+    {
+      "id": 2,
+      "nome": "Rodrigo França da Silva",
+      "documento": "1223344555",
+      "atendimento": "Retorno",
+      "status": "Aguardando médico",
+      "prioridade": "Baixa",
+      "observacao": "",
+      "criadoEm": "26/11/2026, 12:38:13"
+    },
+    {
+      "id": 3,
+      "nome": "maria",
+      "documento": "1222837373",
+      "atendimento": "Enfermagem",
+      "status": "Aguardando triagem",
+      "prioridade": "Não avaliada",
+      "observacao": "",
+      "criadoEm": "27/11/2026, 12:26:16"
+    },
+    {
+      "id": 4,
+      "nome": "will",
+      "documento": "3534344343",
+      "atendimento": "Retorno",
+      "status": "Aguardando triagem",
+      "prioridade": "Não avaliada",
+      "observacao": "",
+      "criadoEm": "27/11/2026, 12:37:46"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "usuario": "admin",
+      "senha": "123",
+      "perfil": "admin"
+    },
+    {
+      "id": 2,
+      "usuario": "atendimento",
+      "senha": "123",
+      "perfil": "atendimento"
+    },
+    {
+      "id": 3,
+      "usuario": "triagem",
+      "senha": "123",
+      "perfil": "triagem"
+    },
+    {
+      "id": 4,
+      "usuario": "medico",
+      "senha": "123",
+      "perfil": "medico"
+    },
+    {
+      "id": 5,
+      "usuario": "almoxarifado",
+      "senha": "123",
+      "perfil": "almoxarifado"
+    },
+    {
+      "id": 5,
+      "usuario": "almoxerifado",
+      "senha": "123",
+      "perfil": "medico"
+    }
+  ],
+  "proximoId": 5,
+  "proximoUsuarioId": 6,
+  "estoque": [
+    {
+      "id": 1,
+      "nome": "Dipirona",
+      "categoria": "Analgesico/Antipiretico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 2,
+      "nome": "Paracetamol",
+      "categoria": "Analgesico/Antipiretico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 3,
+      "nome": "Ácido acetilsalicílico",
+      "categoria": "Analgesico/Antipiretico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 4,
+      "nome": "Ibuprofeno",
+      "categoria": "Anti-inflamatorio",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 5,
+      "nome": "Naproxeno",
+      "categoria": "Anti-inflamatorio",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 6,
+      "nome": "Amoxicilina",
+      "categoria": "Antibiotico",
+      "unidade": "capsulas",
+      "quantidade": 0
+    },
+    {
+      "id": 7,
+      "nome": "Azitromicina",
+      "categoria": "Antibiotico",
+      "unidade": "comprimidos",
+      "quantidade": 5
+    },
+    {
+      "id": 8,
+      "nome": "Cefalexina",
+      "categoria": "Antibiotico",
+      "unidade": "capsulas",
+      "quantidade": 0
+    },
+    {
+      "id": 9,
+      "nome": "Loratadina",
+      "categoria": "Antialergico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 10,
+      "nome": "Cetirizina",
+      "categoria": "Antialergico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 11,
+      "nome": "Omeprazol",
+      "categoria": "Protetor gastrico",
+      "unidade": "capsulas",
+      "quantidade": 0
+    },
+    {
+      "id": 12,
+      "nome": "Pantoprazol",
+      "categoria": "Protetor gastrico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 13,
+      "nome": "Simeticona",
+      "categoria": "Antiespasmodico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 14,
+      "nome": "Butilbrometo de escopolamina",
+      "categoria": "Antiespasmodico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 15,
+      "nome": "Ondansetrona",
+      "categoria": "Antiemetico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 16,
+      "nome": "Metoclopramida",
+      "categoria": "Antiemetico",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 17,
+      "nome": "Soro fisiológico",
+      "categoria": "Solucao",
+      "unidade": "frascos",
+      "quantidade": 0
+    },
+    {
+      "id": 18,
+      "nome": "Solução de glicose",
+      "categoria": "Solucao",
+      "unidade": "frascos",
+      "quantidade": 0
+    },
+    {
+      "id": 19,
+      "nome": "Vitamina C",
+      "categoria": "Vitamina/suplemento",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 20,
+      "nome": "Complexo B",
+      "categoria": "Vitamina/suplemento",
+      "unidade": "comprimidos",
+      "quantidade": 0
+    },
+    {
+      "id": 21,
+      "nome": "Álcool 70%",
+      "categoria": "Geral",
+      "unidade": "frascos",
+      "quantidade": 0
+    },
+    {
+      "id": 22,
+      "nome": "Água oxigenada",
+      "categoria": "Geral",
+      "unidade": "frascos",
+      "quantidade": 0
+    },
+    {
+      "id": 23,
+      "nome": "Vitamina",
+      "categoria": "Vitamina/suplemento",
+      "unidade": "comprimidos",
+      "quantidade": 31
+    }
+  ],
+  "catalogoInicializado": true,
+  "proximoEstoqueId": 24
+}

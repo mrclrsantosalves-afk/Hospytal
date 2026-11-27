@@ -1,0 +1,172 @@
+
+/* TEMA ROSA - PAINEL SENTINELA */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.pagina-painel {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe0eb, #fff5f8);
+    color: #702b48;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+
+.pagina-painel .topo {
+    background: linear-gradient(135deg, #e75480, #c93670);
+    color: white;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px #d94b7b40;
+}
+
+.pagina-painel .topo h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.pagina-painel .topo p {
+    color: #ffe5ee;
+    font-size: 14px;
+}
+
+.pagina-painel .botao-claro {
+    background: white;
+    color: #c93670;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.pagina-painel .botao-claro:hover {
+    background: #ffe0eb;
+    transform: translateY(-2px);
+}
+
+/* CONTEÚDO */
+
+.pagina-painel .conteudo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.pagina-painel .conteudo h2 {
+    color: #c93670;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.pagina-painel .conteudo > p {
+    color: #986078;
+    margin-bottom: 28px;
+}
+
+/* CARTÕES */
+
+.pagina-painel .cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.pagina-painel .cartao {
+    background: white;
+    border: 1px solid #f7c3d5;
+    border-radius: 18px;
+    padding: 25px;
+    text-decoration: none;
+    color: #702b48;
+    box-shadow: 0 5px 18px #c9367015;
+    transition: 0.3s;
+    display: block;
+}
+
+.pagina-painel .cartao:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #c9367030;
+    border-color: #e75480;
+}
+
+.pagina-painel .cartao span {
+    display: inline-block;
+    background: #ffe0eb;
+    color: #c93670;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.pagina-painel .cartao h3 {
+    font-size: 20px;
+    color: #c93670;
+    margin-bottom: 10px;
+}
+
+.pagina-painel .cartao p {
+    color: #986078;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* RESUMO */
+
+.pagina-painel .resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.pagina-painel .numero {
+    background: white;
+    border-left: 5px solid #e75480;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 5px 18px #c9367015;
+}
+
+.pagina-painel .numero p {
+    color: #986078;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.pagina-painel .numero strong {
+    color: #c93670;
+    font-size: 32px;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .pagina-painel .topo {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .pagina-painel .topo h1 {
+        font-size: 24px;
+    }
+
+    .pagina-painel .conteudo {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .pagina-painel .cartoes {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,244 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #fff5f9;
+    color: #60384d;
+}
+
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #fceaf3, #fffafd);
+}
+
+.caixa-login {
+    width: 100%;
+    max-width: 410px;
+    padding: 32px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px #a95f821a;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 6px;
+    color: #a95f82;
+}
+
+.subtitulo, .topo p {
+    color: #946d82;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #e4bfd2;
+    border-radius: 7px;
+    background: #fffafb;
+    color: #60384d;
+}
+
+button, .botao-claro {
+    display: inline-block;
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 15px;
+    background: #d98ab1;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 18px;
+}
+
+button:hover, .botao-claro:hover {
+    background: #b86f94;
+}
+
+.dica {
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #69778b;
+}
+
+.mensagem {
+    margin-top: 12px;
+    color: #187447;
+    font-size: 14px;
+}
+
+.mensagem.erro {
+    color: #b42318;
+}
+
+.topo {
+    padding: 20px 5%;
+    background: #fffafd;
+    border-bottom: 1px solid #efcfde;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.topo h1 {
+    margin: 0 0 4px;
+}
+
+.topo p {
+    margin: 0;
+}
+
+.conteudo {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.cartoes, .resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 22px 0 30px;
+}
+
+.cartao, .numero, .painel {
+    padding: 22px;
+    background: white;
+    border: 1px solid #efcfde;
+    border-radius: 11px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.cartao:hover {
+    border-color: #d98ab1;
+    transform: translateY(-2px);
+}
+
+.cartao span {
+    color: #a95f82;
+    font-weight: bold;
+}
+
+.cartao h3 {
+    margin: 16px 0 8px;
+}
+
+.cartao p, .numero p {
+    margin-bottom: 0;
+    color: #946d82;
+}
+
+.numero strong {
+    display: block;
+    margin-top: 12px;
+    font-size: 30px;
+    color: #a95f82;
+}
+
+.painel {
+    margin-bottom: 22px;
+}
+
+.tabela-larga {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #e5eaf1;
+    text-align: left;
+    vertical-align: middle;
+    font-size: 14px;
+}
+
+th {
+    background: #f4f7fb;
+}
+
+td select, td input {
+    min-width: 120px;
+}
+
+.pagina-tv .conteudo {
+    max-width: 1300px;
+}
+
+.fila-tv {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+}
+
+.chamada {
+    padding: 24px;
+    border-radius: 12px;
+    background: #eaf1ff;
+    border-left: 5px solid #2457a6;
+}
+
+.chamada span {
+    color: #69778b;
+    font-size: 13px;
+}
+
+.chamada h3 {
+    margin: 12px 0;
+    font-size: 24px;
+    color: #2457a6;
+}
+
+.chamada p {
+    margin-bottom: 12px;
+}
+
+.vazio {
+    color: #69778b;
+    padding: 18px 0;
+}
+
+@media (max-width: 600px) {
+    .topo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .caixa-login {
+        padding: 24px;
+    }
+
+    .conteudo {
+        margin-top: 20px;
+    }
+}
